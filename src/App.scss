@@ -1,0 +1,77 @@
+@mixin bord {
+    border: 1px solid black;
+}
+
+@mixin centerContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main {
+    @include centerContainer;
+    background-color: rgb(110, 165, 165);
+    width: 100dvw;
+    height: 100vh;
+}
+
+#calculator-container {
+    width: 340px;
+    height: 420px;
+}
+
+#display {
+    width: 300px;
+    height: 60px;
+    background-color: rgb(85, 128, 128);
+    border-radius: 10px 10px 0px 0px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.value-of-display {
+    width: 295px;
+    height: 50%;
+    display: flex;
+    justify-content: end;
+    color: rgb(139, 22, 22);
+}
+
+.section {
+    width: 336px;
+    height: 62px;
+    
+}
+
+#calculation-display {
+    display: flex;
+    min-height: 50%;
+    height: auto;
+}
+
+#user-input {
+    font-size: 1.5rem;
+    color: beige;
+}
+
+button {
+    width: 78px;
+    height: 60px;
+    margin: 1px;
+    background-color: rgb(71, 73, 67);
+    color: beige;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+}
+
+#divide, #multiply, #subtract, #add{
+    background-color: rgb(8, 104, 104);
+}
+
+#clear{
+    background-color: rgb(117, 56, 53);
+}
+
+#zero {
+    width: 158px;
+}
